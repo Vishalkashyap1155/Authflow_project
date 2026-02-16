@@ -1,0 +1,179 @@
+.editProfile{
+    height: calc(100vh - 100px);
+    position: relative;
+}
+
+.editProfile .handle-loader{
+    position: absolute;
+    width: 100%;
+    height: 90%;
+    background: linear-gradient(rgba(0, 0, 0, 0.17),rgba(0, 0, 0, 0.301));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: green;
+    font-weight: 600;
+}
+
+.editProfile h1{
+    text-align: center;
+    margin: 1rem auto;
+    border-bottom: 0.1rem solid black;
+    
+}
+
+.editProfile .info-container{
+    margin: 1.8rem 0;
+    display: flex;
+    justify-content: start;
+    gap: 3rem;
+}
+
+.editProfile .update-detail-container {
+    border: 0.1rem solid black;
+    flex-basis: 60%;
+    padding: 2rem;
+    border-radius: .2rem;
+}
+
+
+
+
+
+.update-detail-container .inputs-container input{
+    border: 0.1rem solid black;
+    font-size: 1rem;
+    padding: .8rem .5rem;
+}
+
+.editProfile .update-detail-container .sub-inputs-display-flex{
+display: flex;
+justify-content: space-between;
+gap: 1rem;
+}
+
+.editProfile .update-detail-container .sub-inputs-display-flex .input-desgin{
+    flex: 1;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob{
+    display: flex;
+    justify-content: space-between;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob .gender-selection{
+    display: flex;
+    justify-content: space-between;
+    flex-basis: 50%;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob .gender-selection .gender{
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob .dob-container{
+    flex-basis: 50%;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob .dob-container .dob{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.editProfile .update-detail-container .input-desgin .gendersndob .dob-container .dob input{
+    flex-basis:50% ;
+}
+
+.editProfile .update-detail-container .buttons{
+width: 100%;
+display: flex;
+justify-content: space-around;
+}
+
+.editProfile .update-detail-container .buttons button{
+ padding: .6rem 2rem;
+ font-size: 1rem;
+ border: none;
+ border-radius: 0.2rem;
+ background: red;
+ color: white;
+ font-weight: 550;
+}
+
+
+.editProfile .update-detail-container .input-desgin{
+    margin: 0.2rem 0;
+}
+
+
+/* ------------------------ */
+
+.editProfile .photo-container{
+    border: 2px solid black;
+    padding: 1rem;
+    flex-basis: 25%;
+}
+
+.editProfile .info-container .img-container{
+    margin: 1rem auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      width: 15rem;
+    height: 15rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #e5e7eb;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.editProfile .info-container .img-container img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+.editProfile .info-container .left-container .inputnbtn{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.editProfile .info-container .left-container .inputnbtn button{
+    background: red;
+    color: white;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+    font-weight: 550;
+    border-radius: 0.3rem;
+}
+
+.editProfile .info-container .left-container .inputnbtn input{
+       background: rgba(57, 34, 3, 0.832);
+    color: white;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+    font-weight: 550;
+    border-radius: 0.3rem;
+}
+
+.editProfile .backBtn{
+    padding: 0.2rem 1rem;
+    color: white;
+    background: red;
+    font-weight: 550;
+}
